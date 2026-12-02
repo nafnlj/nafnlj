@@ -41,6 +41,7 @@ Feed: https//social.emucafe.org/feed/ for the full site RSS feed (or /author/naf
 I created a "social" [profile](https://social.emucafe.org/patrons/naferrell/profile/) on *The Emu Café Social*. It has a micropost activity stream which is separate from the main part of the site. You can see it [here](https://social.emucafe.org/patrons/naferrell/). It has an [ATOM feed](https://social.emucafe.org/patrons/naferrell/activity/feed/atom/) if you want to add it to your reader.
 
 <!-- ECS-ACTIVITY-LIST:START -->
+- [Nicholas A. Ferrell posted an update: I just finished cropping and adjusting 21 photos for a []](https://social.emucafe.org/activitystream/p/322/)
 - [Nicholas A. Ferrell posted an update: I use Delta Chat to talk to a few of my friends. I just []](https://social.emucafe.org/activitystream/p/321/)
 - [Nicholas A. Ferrell posted an update: I was using Yoga Image Optimizer to compress the featured []](https://social.emucafe.org/activitystream/p/320/)
 - [Nicholas A. Ferrell posted an update: I don&#39;t want to jump the gun but I like what I&#39;ve seen from []](https://social.emucafe.org/activitystream/p/318/)
@@ -52,7 +53,6 @@ I created a "social" [profile](https://social.emucafe.org/patrons/naferrell/prof
 - [Nicholas A. Ferrell posted an update: My next OELVN review project is a 2010 piece called Memo. It []](https://social.emucafe.org/activitystream/p/311/)
 - [Nicholas A. Ferrell posted an update: I just published a visual novel review with an associated []](https://social.emucafe.org/activitystream/p/310/)
 - [Nicholas A. Ferrell posted an update: I definitely did not publish a NLJ article with the headline []](https://social.emucafe.org/activitystream/p/309/)
-- [Nicholas A. Ferrell posted an update: My main email account &lpar;Posteo&rpar; seems to have stopped []](https://social.emucafe.org/activitystream/p/308/)
 <!-- ECS-ACTIVITY-LIST:END -->
 
 ## The Newsletter Leaf Journal... Newsletters
