@@ -9,6 +9,8 @@ I mainly use GitHub to follow projects and repositories that interest me.
 Feed: https//thenewleafjournal.com/feed/ for the full site RSS feed (or /author/naferrell/feed/ for mine). Add atom/ or json/ after /feed/ if you prefer those formats. For any twtxt users out there, you can follow the full site at /feed/twtxt/.
 
 <!-- NLJ-POST-LIST:START -->
+- [The 2026 New York Evacuation Day Commemoration](https://thenewleafjournal.com/the-2026-new-york-evacuation-day-commemoration/)
+- [Outstanding Non-standing NO STANDING Anytime Sign in Carroll Gardens](https://thenewleafjournal.com/outstanding-non-standing-no-standing-anytime-sign-in-carroll-gardens/)
 - [Article Introductions and Respecting Readers](https://thenewleafjournal.com/article-introductions-and-respecting-readers/)
 - [Happy Thanksgiving Inflatable Turkey](https://thenewleafjournal.com/happy-thanksgiving-inflatable-turkey/)
 - [Republishing &amp;#8220;Aunt Susanna&amp;#8217;s Thanksgiving Dinner&amp;#8221; by L.M. Montgomery](https://thenewleafjournal.com/republishing-aunt-susannas-thanksgiving-dinner-by-l-m-montgomery/)
@@ -16,8 +18,6 @@ Feed: https//thenewleafjournal.com/feed/ for the full site RSS feed (or /author/
 - [Animaj, AI in Cartoons, and Children&amp;#8217;s Media](https://thenewleafjournal.com/animaj-ai-in-cartoons-and-childrens-media/)
 - [NBA All Decade-plus Teams &lpar;1998-99 to 2009-10&rpar;](https://thenewleafjournal.com/nba-all-decade-plus-teams-1998-99-to-2009-10/)
 - [The Nice Boat and Quality Anime Train Wrecks](https://thenewleafjournal.com/the-nice-boat-and-quality-anime-train-wrecks/)
-- [Memo &lpar;2010&rpar; &amp;#8211; Visual Novel Review](https://thenewleafjournal.com/memo-2010-visual-novel-review/)
-- [Setting Up fediverse:creator Tags With The SEO Framework](https://thenewleafjournal.com/setting-up-fediversecreator-tags-with-the-seo-framework/)
 <!-- NLJ-POST-LIST:END -->
 
 ## The Emu Café Social Short Posts
