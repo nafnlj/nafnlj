@@ -9,6 +9,7 @@ I mainly use GitHub to follow projects and repositories that interest me.
 Feed: https//thenewleafjournal.com/feed/ for the full site RSS feed (or /author/naferrell/feed/ for mine). Add atom/ or json/ after /feed/ if you prefer those formats. For any twtxt users out there, you can follow the full site at /feed/twtxt/.
 
 <!-- NLJ-POST-LIST:START -->
+- [Brave Search Follows DuckDuckGo With &amp;#8220;No AI&amp;#8221; Subdomain](https://thenewleafjournal.com/brave-search-follows-duckduckgo-with-no-ai-subdomain/)
 - [The 2026 New York Evacuation Day Commemoration](https://thenewleafjournal.com/the-2026-new-york-evacuation-day-commemoration/)
 - [Outstanding Non-standing NO STANDING Anytime Sign in Carroll Gardens](https://thenewleafjournal.com/outstanding-non-standing-no-standing-anytime-sign-in-carroll-gardens/)
 - [Article Introductions and Respecting Readers](https://thenewleafjournal.com/article-introductions-and-respecting-readers/)
@@ -17,7 +18,6 @@ Feed: https//thenewleafjournal.com/feed/ for the full site RSS feed (or /author/
 - [Tastefulness in Online Writing](https://thenewleafjournal.com/tastefulness-in-online-writing/)
 - [Animaj, AI in Cartoons, and Children&amp;#8217;s Media](https://thenewleafjournal.com/animaj-ai-in-cartoons-and-childrens-media/)
 - [NBA All Decade-plus Teams &lpar;1998-99 to 2009-10&rpar;](https://thenewleafjournal.com/nba-all-decade-plus-teams-1998-99-to-2009-10/)
-- [The Nice Boat and Quality Anime Train Wrecks](https://thenewleafjournal.com/the-nice-boat-and-quality-anime-train-wrecks/)
 <!-- NLJ-POST-LIST:END -->
 
 ## The Emu Café Social Short Posts
