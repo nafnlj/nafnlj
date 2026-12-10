@@ -25,6 +25,8 @@ Feed: https//thenewleafjournal.com/feed/ for the full site RSS feed (or /author/
 Feed: https//social.emucafe.org/feed/ for the full site RSS feed (or /author/naferrell/feed/ for mine). Add atom/ or json/ after /feed/ if you prefer those formats. For any twtxt users out there, you can follow the full site at /feed/twtxt/.
 
 <!-- ECS-POST-LIST:START -->
+- [The Boumtje-Boumtje Basketball Legacy](https://social.emucafe.org/naferrell/the-boumtje-boumtje-basketball-legacy-12-09-26/)
+- [Manhattan High Line Pre-park Facts](https://social.emucafe.org/naferrell/nyc-highline-facts-12-09-26/)
 - [Pook-Emu Bee: Links For 12-09-26](https://social.emucafe.org/naferrell/pook-emu-bee-links-for-12-09-26/)
 - [US Merchant Marine Academy and the NCAA D-III Football Playoffs](https://social.emucafe.org/naferrell/us-merchant-marine-academy-and-the-ncaa-d-iii-football-playoffs-11-29-26/)
 - [One of these cars is not like the others](https://social.emucafe.org/naferrell/one-of-these-cars-is-not-like-the-others-11-29-26/)
@@ -32,8 +34,6 @@ Feed: https//social.emucafe.org/feed/ for the full site RSS feed (or /author/naf
 - [Handling Grand Theft @uto in Miniflux](https://social.emucafe.org/naferrell/handling-grand-theft-uto-in-miniflux-11-18-26/)
 - [The SEO Framework Adds Mastodon Tags](https://social.emucafe.org/naferrell/the-seo-framework-adds-mastodon-tags-11-13-26/)
 - [Pook-Emu Bee: Links For 11-13-26](https://social.emucafe.org/naferrell/pook-emu-bee-links-for-11-13-26/)
-- [Checking in on the Kyushu Basho Through Day 4](https://social.emucafe.org/naferrell/checking-in-on-the-kyushu-basho-through-day-4-11-11-2026/)
-- [Pook-Emu Bee: Links For 11-11-26](https://social.emucafe.org/naferrell/pook-emu-bee-links-for-11-11-26/)
 <!-- ECS-POST-LIST:END -->
 
 ## The Emu Café Social Micropost Activity Stream
