@@ -73,6 +73,8 @@ Feed: https://buttondown.com/newsletterleafjournal/rss (note this is a newslette
 Off my own site, you can also follow my most recent Hypothes.is annotations. This is available [via ATOM feed](https://hypothes.is/stream.atom?user=nafnlj).
 
 <!-- HYP-ANN-LIST:START -->
+- [The Post’s 225 icons: The High Line — one of NYC’s rail good ideas](https://hypothes.is/a/O54d2PQREfGlVeutMuPGCg)
+- [The Post’s 225 icons: The High Line — one of NYC’s rail good ideas](https://hypothes.is/a/8UGuqPQQEfGLycNnKy5hqA)
 - [Aunt Susanna&#39;s Thanksgiving Dinner](https://hypothes.is/a/CGFQMuxDEfGQ_kc9Rh8Wuw)
 - [US Merchant Marine Academy looking to make more history in Division III football playoffs](https://hypothes.is/a/mfnvluxCEfGfArvs9QrFhA)
 - [Japanese Content | Palm Source - Palm Software and Palm OS](https://hypothes.is/a/dBJxUurwEfGUnSebZlyTvw)
@@ -83,8 +85,6 @@ Off my own site, you can also follow my most recent Hypothes.is annotations. Thi
 - [Toys R Us is leaving Japan after 35 years in the country](https://hypothes.is/a/kRt3ur00EfGkasMLW6fL9g)
 - [Kimi Crawlers](https://hypothes.is/a/mk07lKfkEfG-NS9VibMnJg)
 - [[Note] Pokémon is Older than Tamagotchi](https://hypothes.is/a/gvC3iqZqEfGmSnfm-a289w)
-- [[Note] Pokémon is Older than Tamagotchi](https://hypothes.is/a/JNBWfKY_EfGjskdLKIpo-Q)
-- [Shame turnstile jumpers to cut down on fare evasion, MTA board member says | amNewYork](https://hypothes.is/a/07O_-KNgEfGdFqe6Jl5FYA)
 <!-- HYP-ANN-LIST:END -->
 
 ## Socials
