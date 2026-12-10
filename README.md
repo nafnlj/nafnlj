@@ -41,6 +41,7 @@ Feed: https//social.emucafe.org/feed/ for the full site RSS feed (or /author/naf
 I created a "social" [profile](https://social.emucafe.org/patrons/naferrell/profile/) on *The Emu Café Social*. It has a micropost activity stream which is separate from the main part of the site. You can see it [here](https://social.emucafe.org/patrons/naferrell/). It has an [ATOM feed](https://social.emucafe.org/patrons/naferrell/activity/feed/atom/) if you want to add it to your reader.
 
 <!-- ECS-ACTIVITY-LIST:START -->
+- [Nicholas A. Ferrell posted an update: Everyone should try the random post button on the sidebar []](https://social.emucafe.org/activitystream/p/325/)
 - [Nicholas A. Ferrell posted an update: I upgraded to the premium version of The SEO Framework. Gotta []](https://social.emucafe.org/activitystream/p/324/)
 - [Nicholas A. Ferrell posted an update: I&#39;m writing alt text for many visual novel screen captures []](https://social.emucafe.org/activitystream/p/323/)
 - [Nicholas A. Ferrell posted an update: I just finished cropping and adjusting 21 photos for a []](https://social.emucafe.org/activitystream/p/322/)
@@ -52,7 +53,6 @@ I created a "social" [profile](https://social.emucafe.org/patrons/naferrell/prof
 - [Nicholas A. Ferrell posted an update: This has been a good stretch for website comebacks. First []](https://social.emucafe.org/activitystream/p/315/)
 - [Nicholas A. Ferrell posted an update: This dwnupd is hitting my NLJ images hard. But I blocked it []](https://social.emucafe.org/activitystream/p/314/)
 - [Nicholas A. Ferrell posted an update: My new visual novel review of Once Upon a Hallow&#39;s Eve []](https://social.emucafe.org/activitystream/p/313/)
-- [Nicholas A. Ferrell posted an update: My next OELVN review project is a 2010 piece called Memo. It []](https://social.emucafe.org/activitystream/p/311/)
 <!-- ECS-ACTIVITY-LIST:END -->
 
 ## The Newsletter Leaf Journal... Newsletters
