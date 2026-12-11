@@ -73,6 +73,9 @@ Feed: https://buttondown.com/newsletterleafjournal/rss (note this is a newslette
 Off my own site, you can also follow my most recent Hypothes.is annotations. This is available [via ATOM feed](https://hypothes.is/stream.atom?user=nafnlj).
 
 <!-- HYP-ANN-LIST:START -->
+- [How AI has upended recipe blogging](https://hypothes.is/a/FRBk8PTAEfGKrJuum9WgzQ)
+- [Southwest Airlines plans Americas&#39; largest airport lounge in Denver as carriers chase high-spending flyers](https://hypothes.is/a/lHZhKPS_EfG1s196jB_JOw)
+- [Exclusive | The most dangerous subway stations in NYC — and the borough with 5 of the worst](https://hypothes.is/a/I3afQvS_EfGVhMvrRDFA-A)
 - [The Post’s 225 icons: The High Line — one of NYC’s rail good ideas](https://hypothes.is/a/O54d2PQREfGlVeutMuPGCg)
 - [The Post’s 225 icons: The High Line — one of NYC’s rail good ideas](https://hypothes.is/a/8UGuqPQQEfGLycNnKy5hqA)
 - [Aunt Susanna&#39;s Thanksgiving Dinner](https://hypothes.is/a/CGFQMuxDEfGQ_kc9Rh8Wuw)
@@ -82,9 +85,6 @@ Off my own site, you can also follow my most recent Hypothes.is annotations. Thi
 - [Sumo: 33-yr-old Churanoumi becomes 1st komusubi from Okinawa Pref. - The Mainichi](https://hypothes.is/a/_xLIbtjbEfGnpoPnhhKEwQ)
 - [Jaadugar: A Witch in Mongolia Anime Casts Sumo Wrestlers Tamawashi, Tamashoho](https://hypothes.is/a/-CCL9NcyEfG3AEcltRVi5g)
 - [Catholic Church Statistics 2026 - Agenzia Fides](https://hypothes.is/a/bmOCntYHEfG8Xj_vHrcVvw)
-- [Toys R Us is leaving Japan after 35 years in the country](https://hypothes.is/a/kRt3ur00EfGkasMLW6fL9g)
-- [Kimi Crawlers](https://hypothes.is/a/mk07lKfkEfG-NS9VibMnJg)
-- [[Note] Pokémon is Older than Tamagotchi](https://hypothes.is/a/gvC3iqZqEfGmSnfm-a289w)
 <!-- HYP-ANN-LIST:END -->
 
 ## Socials
