@@ -73,6 +73,7 @@ Feed: https://buttondown.com/newsletterleafjournal/rss (note this is a newslette
 Off my own site, you can also follow my most recent Hypothes.is annotations. This is available [via ATOM feed](https://hypothes.is/stream.atom?user=nafnlj).
 
 <!-- HYP-ANN-LIST:START -->
+- [More Than 1 in 3 Adults Are Turning to AI for Grocery Decisions](https://hypothes.is/a/l5edJvWDEfGAnS9gqNO9wA)
 - [How AI has upended recipe blogging](https://hypothes.is/a/FRBk8PTAEfGKrJuum9WgzQ)
 - [Southwest Airlines plans Americas&#39; largest airport lounge in Denver as carriers chase high-spending flyers](https://hypothes.is/a/lHZhKPS_EfG1s196jB_JOw)
 - [Exclusive | The most dangerous subway stations in NYC — and the borough with 5 of the worst](https://hypothes.is/a/I3afQvS_EfGVhMvrRDFA-A)
@@ -84,7 +85,6 @@ Off my own site, you can also follow my most recent Hypothes.is annotations. Thi
 - [Sumo: 33-yr-old Churanoumi becomes 1st komusubi from Okinawa Pref. - The Mainichi](https://hypothes.is/a/Ri6BotjcEfGfiPcHiJOD6g)
 - [Sumo: 33-yr-old Churanoumi becomes 1st komusubi from Okinawa Pref. - The Mainichi](https://hypothes.is/a/_xLIbtjbEfGnpoPnhhKEwQ)
 - [Jaadugar: A Witch in Mongolia Anime Casts Sumo Wrestlers Tamawashi, Tamashoho](https://hypothes.is/a/-CCL9NcyEfG3AEcltRVi5g)
-- [Catholic Church Statistics 2026 - Agenzia Fides](https://hypothes.is/a/bmOCntYHEfG8Xj_vHrcVvw)
 <!-- HYP-ANN-LIST:END -->
 
 ## Socials
