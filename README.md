@@ -73,6 +73,10 @@ Feed: https://buttondown.com/newsletterleafjournal/rss (note this is a newslette
 Off my own site, you can also follow my most recent Hypothes.is annotations. This is available [via ATOM feed](https://hypothes.is/stream.atom?user=nafnlj).
 
 <!-- HYP-ANN-LIST:START -->
+- [Vatican transfers pastoral care of Cayman Islands from Detroit to Miami - Detroit Catholic](https://hypothes.is/a/Xh-VOPXkEfGKr9vr4V0Lgw)
+- [Vatican transfers pastoral care of Cayman Islands from Detroit to Miami - Detroit Catholic](https://hypothes.is/a/L1dKwPXkEfGnMOvb01G0eg)
+- [Vatican transfers pastoral care of Cayman Islands from Detroit to Miami - Detroit Catholic](https://hypothes.is/a/GV-DXvXkEfGxHAM1u5VUmQ)
+- [Vatican transfers pastoral care of Cayman Islands from Detroit to Miami - Detroit Catholic](https://hypothes.is/a/jXyATvXjEfGa1msZpYpOWg)
 - [More Than 1 in 3 Adults Are Turning to AI for Grocery Decisions](https://hypothes.is/a/l5edJvWDEfGAnS9gqNO9wA)
 - [How AI has upended recipe blogging](https://hypothes.is/a/FRBk8PTAEfGKrJuum9WgzQ)
 - [Southwest Airlines plans Americas&#39; largest airport lounge in Denver as carriers chase high-spending flyers](https://hypothes.is/a/lHZhKPS_EfG1s196jB_JOw)
@@ -81,10 +85,6 @@ Off my own site, you can also follow my most recent Hypothes.is annotations. Thi
 - [The Post’s 225 icons: The High Line — one of NYC’s rail good ideas](https://hypothes.is/a/8UGuqPQQEfGLycNnKy5hqA)
 - [Aunt Susanna&#39;s Thanksgiving Dinner](https://hypothes.is/a/CGFQMuxDEfGQ_kc9Rh8Wuw)
 - [US Merchant Marine Academy looking to make more history in Division III football playoffs](https://hypothes.is/a/mfnvluxCEfGfArvs9QrFhA)
-- [Japanese Content | Palm Source - Palm Software and Palm OS](https://hypothes.is/a/dBJxUurwEfGUnSebZlyTvw)
-- [Sumo: 33-yr-old Churanoumi becomes 1st komusubi from Okinawa Pref. - The Mainichi](https://hypothes.is/a/Ri6BotjcEfGfiPcHiJOD6g)
-- [Sumo: 33-yr-old Churanoumi becomes 1st komusubi from Okinawa Pref. - The Mainichi](https://hypothes.is/a/_xLIbtjbEfGnpoPnhhKEwQ)
-- [Jaadugar: A Witch in Mongolia Anime Casts Sumo Wrestlers Tamawashi, Tamashoho](https://hypothes.is/a/-CCL9NcyEfG3AEcltRVi5g)
 <!-- HYP-ANN-LIST:END -->
 
 ## Socials
