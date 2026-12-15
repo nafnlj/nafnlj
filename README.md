@@ -73,6 +73,7 @@ Feed: https://buttondown.com/newsletterleafjournal/rss (note this is a newslette
 Off my own site, you can also follow my most recent Hypothes.is annotations. This is available [via ATOM feed](https://hypothes.is/stream.atom?user=nafnlj).
 
 <!-- HYP-ANN-LIST:START -->
+- [Why is movie theater popcorn so outrageously expensive?](https://hypothes.is/a/jZkOvvg0EfGaqjs8p9r35g)
 - [Vatican transfers pastoral care of Cayman Islands from Detroit to Miami - Detroit Catholic](https://hypothes.is/a/Xh-VOPXkEfGKr9vr4V0Lgw)
 - [Vatican transfers pastoral care of Cayman Islands from Detroit to Miami - Detroit Catholic](https://hypothes.is/a/L1dKwPXkEfGnMOvb01G0eg)
 - [Vatican transfers pastoral care of Cayman Islands from Detroit to Miami - Detroit Catholic](https://hypothes.is/a/GV-DXvXkEfGxHAM1u5VUmQ)
@@ -84,7 +85,6 @@ Off my own site, you can also follow my most recent Hypothes.is annotations. Thi
 - [The Post’s 225 icons: The High Line — one of NYC’s rail good ideas](https://hypothes.is/a/O54d2PQREfGlVeutMuPGCg)
 - [The Post’s 225 icons: The High Line — one of NYC’s rail good ideas](https://hypothes.is/a/8UGuqPQQEfGLycNnKy5hqA)
 - [Aunt Susanna&#39;s Thanksgiving Dinner](https://hypothes.is/a/CGFQMuxDEfGQ_kc9Rh8Wuw)
-- [US Merchant Marine Academy looking to make more history in Division III football playoffs](https://hypothes.is/a/mfnvluxCEfGfArvs9QrFhA)
 <!-- HYP-ANN-LIST:END -->
 
 ## Socials
