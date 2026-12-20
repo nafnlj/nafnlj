@@ -60,12 +60,12 @@ I created a "social" [profile](https://social.emucafe.org/patrons/naferrell/prof
 Feed: https://buttondown.com/newsletterleafjournal/rss (note this is a newsletter, so you can also [sign up by email](https://buttondown.com/newsletterleafjournal#subscribe-form).
 
 <!-- NLLJ-POST-LIST:START -->
+- [Palmcorn Christmas Special 〜 Newsletter Leaf Journal CCCXI](https://buttondown.com/newsletterleafjournal/archive/311/)
 - [Bravely Humane Duck 〜 Newsletter Leaf Journal CCCX](https://buttondown.com/newsletterleafjournal/archive/310/)
 - [Commemorative Evacuation 〜 Newsletter Leaf Journal CCCIX](https://buttondown.com/newsletterleafjournal/archive/309/)
 - [Tasteful Mail 〜 Newsletter Leaf Journal CCCVIII](https://buttondown.com/newsletterleafjournal/archive/308/)
 - [Holiday Memo 〜 Newsletter Leaf Journal CCCVII](https://buttondown.com/newsletterleafjournal/archive/307/)
 - [New Score Disclosures 〜 Newsletter Leaf Journal CCCVI](https://buttondown.com/newsletterleafjournal/archive/306/)
-- [Hallow&#39;s Leftovers 〜 Newsletter Leaf Journal CCCV](https://buttondown.com/newsletterleafjournal/archive/305/)
 <!-- NLLJ-POST-LIST:END -->
 
 ## Hypothes.is
