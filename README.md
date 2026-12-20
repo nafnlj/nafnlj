@@ -9,6 +9,7 @@ I mainly use GitHub to follow projects and repositories that interest me.
 Feed: https//thenewleafjournal.com/feed/ for the full site RSS feed (or /author/naferrell/feed/ for mine). Add atom/ or json/ after /feed/ if you prefer those formats. For any twtxt users out there, you can follow the full site at /feed/twtxt/.
 
 <!-- NLJ-POST-LIST:START -->
+- [Christmas Eyeball Pumpkin in Cobble Hill](https://thenewleafjournal.com/christmas-eyeball-pumpkin-in-cobble-hill/)
 - [Cell Crack &amp;#8211; Palm OS Japanese Visual Novel Review](https://thenewleafjournal.com/cell-crack-palm-os-japanese-visual-novel-review/)
 - [Movie Theater Popcorn Outside the Theater](https://thenewleafjournal.com/movie-theater-popcorn-outside-the-theater/)
 - [Brave Search Follows DuckDuckGo With &amp;#8220;No AI&amp;#8221; Subdomain](https://thenewleafjournal.com/brave-search-follows-duckduckgo-with-no-ai-subdomain/)
@@ -17,7 +18,6 @@ Feed: https//thenewleafjournal.com/feed/ for the full site RSS feed (or /author/
 - [Article Introductions and Respecting Readers](https://thenewleafjournal.com/article-introductions-and-respecting-readers/)
 - [Happy Thanksgiving Inflatable Turkey](https://thenewleafjournal.com/happy-thanksgiving-inflatable-turkey/)
 - [Republishing &amp;#8220;Aunt Susanna&amp;#8217;s Thanksgiving Dinner&amp;#8221; by L.M. Montgomery](https://thenewleafjournal.com/republishing-aunt-susannas-thanksgiving-dinner-by-l-m-montgomery/)
-- [Tastefulness in Online Writing](https://thenewleafjournal.com/tastefulness-in-online-writing/)
 <!-- NLJ-POST-LIST:END -->
 
 ## The Emu Café Social Short Posts
