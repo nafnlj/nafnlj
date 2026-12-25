@@ -9,6 +9,7 @@ I mainly use GitHub to follow projects and repositories that interest me.
 Feed: https//thenewleafjournal.com/feed/ for the full site RSS feed (or /author/naferrell/feed/ for mine). Add atom/ or json/ after /feed/ if you prefer those formats. For any twtxt users out there, you can follow the full site at /feed/twtxt/.
 
 <!-- NLJ-POST-LIST:START -->
+- [Christmas Decorations in Brooklyn &lpar;2026&rpar;](https://thenewleafjournal.com/christmas-decorations-in-brooklyn-2026/)
 - [Silver Hair in Until the train comes &lpar;Visual Novel&rpar;](https://thenewleafjournal.com/silver-hair-in-until-the-train-comes-visual-novel/)
 - [Until the train comes &amp;#8211; Visual Novel Review](https://thenewleafjournal.com/until-the-train-comes-visual-novel-review/)
 - [Christmas Eyeball Pumpkin in Cobble Hill](https://thenewleafjournal.com/christmas-eyeball-pumpkin-in-cobble-hill/)
@@ -17,7 +18,6 @@ Feed: https//thenewleafjournal.com/feed/ for the full site RSS feed (or /author/
 - [Brave Search Follows DuckDuckGo With &amp;#8220;No AI&amp;#8221; Subdomain](https://thenewleafjournal.com/brave-search-follows-duckduckgo-with-no-ai-subdomain/)
 - [The 2026 New York Evacuation Day Commemoration](https://thenewleafjournal.com/the-2026-new-york-evacuation-day-commemoration/)
 - [Outstanding Non-standing NO STANDING Anytime Sign in Carroll Gardens](https://thenewleafjournal.com/outstanding-non-standing-no-standing-anytime-sign-in-carroll-gardens/)
-- [Article Introductions and Respecting Readers](https://thenewleafjournal.com/article-introductions-and-respecting-readers/)
 <!-- NLJ-POST-LIST:END -->
 
 ## The Emu Café Social Short Posts
