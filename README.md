@@ -25,6 +25,7 @@ Feed: https//thenewleafjournal.com/feed/ for the full site RSS feed (or /author/
 Feed: https//social.emucafe.org/feed/ for the full site RSS feed (or /author/naferrell/feed/ for mine). Add atom/ or json/ after /feed/ if you prefer those formats. For any twtxt users out there, you can follow the full site at /feed/twtxt/.
 
 <!-- ECS-POST-LIST:START -->
+- [White Christmas in New South Wales](https://social.emucafe.org/naferrell/white-christmas-in-new-south-wales-12-25-26/)
 - [Ryukishi07 on Jun Maeda &lpar;2013&rpar;](https://social.emucafe.org/naferrell/ryukishi07-on-jun-maeda-2013-12-15-26/)
 - [Pook-Emu Bee: Links For 12-14-26](https://social.emucafe.org/naferrell/pook-emu-bee-links-for-12-14-26/)
 - [On Fretting About Phones vs Books](https://social.emucafe.org/naferrell/on-fretting-about-phones-vs-books-12-13-26/)
@@ -33,7 +34,6 @@ Feed: https//social.emucafe.org/feed/ for the full site RSS feed (or /author/naf
 - [Big Airport Lounges](https://social.emucafe.org/naferrell/big-airport-lounges-12-10-26/)
 - [Pook-Emu Bee: Links For 12-10-26](https://social.emucafe.org/naferrell/pook-emu-bee-links-for-12-10-26/)
 - [The Boumtje-Boumtje Basketball Legacy](https://social.emucafe.org/naferrell/the-boumtje-boumtje-basketball-legacy-12-09-26/)
-- [Manhattan High Line Pre-park Facts](https://social.emucafe.org/naferrell/nyc-highline-facts-12-09-26/)
 <!-- ECS-POST-LIST:END -->
 
 ## The Emu Café Social Micropost Activity Stream
