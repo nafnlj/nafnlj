@@ -9,6 +9,7 @@ I mainly use GitHub to follow projects and repositories that interest me.
 Feed: https//thenewleafjournal.com/feed/ for the full site RSS feed (or /author/naferrell/feed/ for mine). Add atom/ or json/ after /feed/ if you prefer those formats. For any twtxt users out there, you can follow the full site at /feed/twtxt/.
 
 <!-- NLJ-POST-LIST:START -->
+- [On Christmas Tree Vending Regulations in NYC](https://thenewleafjournal.com/on-christmas-tree-vending-regulations-in-nyc/)
 - [Traffic Cone Christmas Tree in DUMBO &lpar;2025&rpar;](https://thenewleafjournal.com/traffic-cone-christmas-tree-in-dumbo-2025/)
 - [Christmas Decorations in Brooklyn &lpar;2026&rpar;](https://thenewleafjournal.com/christmas-decorations-in-brooklyn-2026/)
 - [Silver Hair in Until the train comes &lpar;Visual Novel&rpar;](https://thenewleafjournal.com/silver-hair-in-until-the-train-comes-visual-novel/)
@@ -17,7 +18,6 @@ Feed: https//thenewleafjournal.com/feed/ for the full site RSS feed (or /author/
 - [Cell Crack &amp;#8211; Palm OS Japanese Visual Novel Review](https://thenewleafjournal.com/cell-crack-palm-os-japanese-visual-novel-review/)
 - [Movie Theater Popcorn Outside the Theater](https://thenewleafjournal.com/movie-theater-popcorn-outside-the-theater/)
 - [Brave Search Follows DuckDuckGo With &amp;#8220;No AI&amp;#8221; Subdomain](https://thenewleafjournal.com/brave-search-follows-duckduckgo-with-no-ai-subdomain/)
-- [The 2026 New York Evacuation Day Commemoration](https://thenewleafjournal.com/the-2026-new-york-evacuation-day-commemoration/)
 <!-- NLJ-POST-LIST:END -->
 
 ## The Emu Café Social Short Posts
