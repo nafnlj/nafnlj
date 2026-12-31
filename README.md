@@ -25,6 +25,7 @@ Feed: https//thenewleafjournal.com/feed/ for the full site RSS feed (or /author/
 Feed: https//social.emucafe.org/feed/ for the full site RSS feed (or /author/naferrell/feed/ for mine). Add atom/ or json/ after /feed/ if you prefer those formats. For any twtxt users out there, you can follow the full site at /feed/twtxt/.
 
 <!-- ECS-POST-LIST:START -->
+- [2026 Headline of the Year &lpar;Sixth Tone&rpar;](https://social.emucafe.org/naferrell/2026-headline-of-the-year-12-30-26/)
 - [Takoto of Ecruteak Forest on Making Websites](https://social.emucafe.org/naferrell/takoto-of-ecruteak-forest-on-making-websites-12-30-26/)
 - [Pook-Emu Bee: Links For 12-30-26](https://social.emucafe.org/naferrell/pook-emu-bee-links-for-12-30-26/)
 - [White Christmas in New South Wales](https://social.emucafe.org/naferrell/white-christmas-in-new-south-wales-12-25-26/)
@@ -33,7 +34,6 @@ Feed: https//social.emucafe.org/feed/ for the full site RSS feed (or /author/naf
 - [On Fretting About Phones vs Books](https://social.emucafe.org/naferrell/on-fretting-about-phones-vs-books-12-13-26/)
 - [Learning About Diocesan Oversight of the Cayman Islands](https://social.emucafe.org/naferrell/learning-about-diocesan-oversight-of-the-cayman-islands-12-11-26/)
 - [Pook-Emu Bee: Links For 12-11-26](https://social.emucafe.org/naferrell/pook-emu-bee-links-for-12-11-26/)
-- [Big Airport Lounges](https://social.emucafe.org/naferrell/big-airport-lounges-12-10-26/)
 <!-- ECS-POST-LIST:END -->
 
 ## The Emu Café Social Micropost Activity Stream
