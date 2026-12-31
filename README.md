@@ -41,6 +41,8 @@ Feed: https//social.emucafe.org/feed/ for the full site RSS feed (or /author/naf
 I created a "social" [profile](https://social.emucafe.org/patrons/naferrell/profile/) on *The Emu Café Social*. It has a micropost activity stream which is separate from the main part of the site. You can see it [here](https://social.emucafe.org/patrons/naferrell/). It has an [ATOM feed](https://social.emucafe.org/patrons/naferrell/activity/feed/atom/) if you want to add it to your reader.
 
 <!-- ECS-ACTIVITY-LIST:START -->
+- [Nicholas A. Ferrell posted an update: Moving into 2027, I want to share more non-article []](https://social.emucafe.org/activitystream/p/330/)
+- [Nicholas A. Ferrell posted an update: I decided to start formatting Pook-Emu Bee links in the same []](https://social.emucafe.org/activitystream/p/329/)
 - [Nicholas A. Ferrell posted an update: I&#39;m having D&#39;Amico&#39;s White Christmas blend coffee for []](https://social.emucafe.org/activitystream/p/328/)
 - [Nicholas A. Ferrell posted an update: One downside of 2FA is that it makes signing in to your []](https://social.emucafe.org/activitystream/p/327/)
 - [Nicholas A. Ferrell posted an update: I&#39;m not seeing my new posts on our ActivityPub profile from []](https://social.emucafe.org/activitystream/p/326/)
@@ -51,8 +53,6 @@ I created a "social" [profile](https://social.emucafe.org/patrons/naferrell/prof
 - [Nicholas A. Ferrell posted an update: I use Delta Chat to talk to a few of my friends. I just []](https://social.emucafe.org/activitystream/p/321/)
 - [Nicholas A. Ferrell posted an update: I was using Yoga Image Optimizer to compress the featured []](https://social.emucafe.org/activitystream/p/320/)
 - [Nicholas A. Ferrell posted an update: I don&#39;t want to jump the gun but I like what I&#39;ve seen from []](https://social.emucafe.org/activitystream/p/318/)
-- [Nicholas A. Ferrell posted an update: The SEO Framework now has fediverse:creator functionality []](https://social.emucafe.org/activitystream/p/317/)
-- [Nicholas A. Ferrell posted an update: Yoshinofuji&#39;s win over Onosato yesterday gets my yusho pick []](https://social.emucafe.org/activitystream/p/316/)
 <!-- ECS-ACTIVITY-LIST:END -->
 
 ## The Newsletter Leaf Journal... Newsletters
