@@ -9,6 +9,7 @@ I mainly use GitHub to follow projects and repositories that interest me.
 Feed: https//thenewleafjournal.com/feed/ for the full site RSS feed (or /author/naferrell/feed/ for mine). Add atom/ or json/ after /feed/ if you prefer those formats. For any twtxt users out there, you can follow the full site at /feed/twtxt/.
 
 <!-- NLJ-POST-LIST:START -->
+- [Most Visited New Leaf Journal Articles of 2026](https://thenewleafjournal.com/most-visited-new-leaf-journal-articles-of-2026/)
 - [Park of the weekend &amp;#8211; Visual Novel Review](https://thenewleafjournal.com/park-of-the-weekend-visual-novel-review/)
 - [52 Recommended Articles From Around the Web &lpar;2026&rpar;](https://thenewleafjournal.com/52-recommended-articles-from-around-the-web-2026/)
 - [52 Things I Learned in 2026](https://thenewleafjournal.com/52-things-i-learned-in-2026/)
@@ -17,7 +18,6 @@ Feed: https//thenewleafjournal.com/feed/ for the full site RSS feed (or /author/
 - [Christmas Decorations in Brooklyn &lpar;2026&rpar;](https://thenewleafjournal.com/christmas-decorations-in-brooklyn-2026/)
 - [Silver Hair in Until the train comes &lpar;Visual Novel&rpar;](https://thenewleafjournal.com/silver-hair-in-until-the-train-comes-visual-novel/)
 - [Until the train comes &amp;#8211; Visual Novel Review](https://thenewleafjournal.com/until-the-train-comes-visual-novel-review/)
-- [Christmas Eyeball Pumpkin in Cobble Hill](https://thenewleafjournal.com/christmas-eyeball-pumpkin-in-cobble-hill/)
 <!-- NLJ-POST-LIST:END -->
 
 ## The Emu Café Social Short Posts
